@@ -49,7 +49,8 @@ function confirmBox(title, text, okLabel, action){
 function igelForm(ig){
   const neu = !ig; ig = ig || {};
   form(neu ? 'Igel aufnehmen' : 'Stammdaten bearbeiten', [
-    {k:'name',label:'Name',required:true,value:ig.name},
+    {k:'name',label:'Name bzw. Farbe',required:true,value:ig.name},
+    {k:'finder',label:'Igelfinder',value:ig.finder},
     {k:'aufnahme',label:'Aufgenommen am',type:'date',required:true,value:ig.aufnahme||today()},
     ...(neu ? [{k:'g',label:'Gewicht bei Aufnahme (g)',type:'number',min:10,max:3000}] : []),
     {k:'status',label:'Status',type:'select',options:Object.entries(STATUS),value:ig.status||'pflege'},

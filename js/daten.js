@@ -16,7 +16,7 @@ const Daten = (() => {
   const leer = v => v === '' || v === undefined ? null : v;
 
   /* App-Feld -> Spalte */
-  const IGEL = { name:'name', status:'status', aufnahme:'aufnahme', geschlecht:'geschlecht', alter:'alter_gruppe', fundort:'fundort', umstaende:'umstaende', merkmale:'merkmale', endeDatum:'ende_datum', endeOrt:'ende_ort', endeNotiz:'ende_notiz', foto:'foto_pfad' };
+  const IGEL = { name:'name', status:'status', aufnahme:'aufnahme', geschlecht:'geschlecht', alter:'alter_gruppe', fundort:'fundort', umstaende:'umstaende', merkmale:'merkmale', finder:'finder', endeDatum:'ende_datum', endeOrt:'ende_ort', endeNotiz:'ende_notiz', foto:'foto_pfad' };
   const EINTRAG = { typ:'typ', zeit:'zeit', g:'g', notiz:'notiz', fressen:'fressen', kot:'kot', temp:'temp', praxis:'praxis', befund:'befund', behandlung:'behandlung', probe:'probe', wieder:'wieder', asset:'foto_pfad' };
   const MED = { igelId:'igel_id', name:'name', dosis:'dosis', zeiten:'zeiten', intervall:'intervall', start:'start_datum', ende:'ende_datum', hinweis:'hinweis', beendet:'beendet' };
   const zurDb = (map, o) => Object.fromEntries(Object.entries(map).filter(([k]) => k in o).map(([k,c]) => [c, leer(o[k])]));
