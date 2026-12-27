@@ -4,6 +4,6 @@
    Den Schutz übernehmen Anmeldung und Zugriffsregeln (Row Level Security) in der Datenbank.
    NIEMALS hier eintragen: den "secret key" oder "service_role key". */
 const CONFIG = {
-  url: 'https://bkohyztiblffhyyjccoo.supabase.co',
-  key: 'sb_publishable_OTT2srEEorFp2x7gKW3IlA__e1XmadO',
+  url: 'https://ndpqmchpwgobeqznhagu.supabase.co',
+  key: 'sb_publishable_8S9rI02wWbNUazgAkiWBUg_XvJ0VPye',
 };
