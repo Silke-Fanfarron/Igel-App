@@ -55,7 +55,7 @@ function igelForm(ig){
     ...(neu ? [{k:'g',label:'Gewicht bei Aufnahme (g)',type:'number',min:10,max:3000}] : []),
     {k:'status',label:'Status',type:'select',options:Object.entries(STATUS),value:ig.status||'pflege'},
     {k:'geschlecht',label:'Geschlecht',type:'select',options:[['unbekannt','Unbekannt'],['weiblich','Weiblich'],['männlich','Männlich']],value:ig.geschlecht},
-    {k:'alter',label:'Alter',type:'select',options:[['unbekannt','Unbekannt'],['Jungtier','Jungtier'],['erwachsen','Erwachsen']],value:ig.alter},
+    {k:'alter',label:'Alter',type:'select',options:[['unbekannt','Unbekannt'],['Igelsäugling','Igelsäugling'],['Jungtier','Jungtier'],['erwachsen','Erwachsen']],value:ig.alter},
     {k:'fundort',label:'Fundort',value:ig.fundort},
     {k:'umstaende',label:'Fundumstände',type:'textarea',value:ig.umstaende},
     {k:'merkmale',label:'Erkennungsmerkmale',value:ig.merkmale},
